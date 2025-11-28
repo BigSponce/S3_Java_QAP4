@@ -1,0 +1,4 @@
+101,Asprin,12.5,500mg
+102,Ibuprofen,15.99,200mg
+103,Amoxicillin,24.75,250mg
+104,Lisinopril,18.5,10mg
